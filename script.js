@@ -368,19 +368,28 @@ document.addEventListener('DOMContentLoaded', () => {
 
             if (isValid) {
                 const submitBtn = document.getElementById('contact-submit-btn');
-                const originalText = submitBtn.innerHTML;
-
                 submitBtn.disabled = true;
-                submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
+                submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending Message...';
 
-                setTimeout(() => {
-                    showToast('Message sent successfully! Shifa will respond shortly.', 'success');
-                    contactForm.reset();
-                    submitBtn.disabled = false;
-                    submitBtn.innerHTML = originalText;
-                }, 1200);
+                // Submit form to Web3Forms
+                contactForm.submit();
             }
         });
+    }
+
+    // Check if user redirected back after submitting form
+    if (window.location.search.includes('submitted=true')) {
+        setTimeout(() => {
+            showToast('Message sent successfully! Shifa will respond shortly.', 'success');
+            // Clean URL query parameter
+            window.history.replaceState({}, document.title, window.location.pathname);
+        }, 300);
+    }
+
+    function triggerMailtoFallback(name, email, subject, message) {
+        const body = `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`;
+        const mailtoUrl = `mailto:shifa.shaikh262005@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        window.location.href = mailtoUrl;
     }
 
     function showFieldError(errorId, show) {

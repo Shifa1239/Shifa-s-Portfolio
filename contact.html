@@ -189,8 +189,14 @@
 
                     <!-- Right: Contact Form -->
                     <div class="contact-form-column reveal-on-scroll reveal-delay-2">
-                        <form id="portfolio-contact-form" class="contact-form-box" novalidate>
+                        <form id="portfolio-contact-form" action="https://formsubmit.co/shifa.shaikh262005@gmail.com" method="POST" class="contact-form-box" novalidate>
                             <h3 class="form-title"><i class="fa-solid fa-paper-plane"></i> Send Me a Message</h3>
+
+                            <!-- FormSubmit Integration Configuration -->
+                            <input type="hidden" name="_next" value="https://shifa-s-portfolio.vercel.app/contact.html?submitted=true">
+                            <input type="hidden" name="_captcha" value="false">
+                            <input type="hidden" name="_subject" value="New Message from Portfolio Website!">
+
 
                             <div class="form-grid">
                                 <div class="form-group">
