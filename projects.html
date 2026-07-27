@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light-blue">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Featured Projects | Shifa Shaikh - Data Science & AI Portfolio</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Explore Python, SQL, and Data Science projects created by Shifa Shaikh including Cafe Menu Management System, Sales Analytics Dashboard, and AI Logic Engine.">
+    <meta name="keywords"
+        content="Shifa Shaikh, Projects, Cafe Menu Management System, Python, SQL, Streamlit, Data Science, AI Logic Engine, Chittorgarh">
+    <meta name="author" content="Shifa Shaikh">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+
+    <!-- Custom Animated Pointer -->
+    <div class="custom-cursor-dot" id="cursor-dot"></div>
+    <div class="custom-cursor-outline" id="cursor-outline"></div>
+
+    <!-- Background Animated Tech Mesh canvas -->
+    <canvas id="tech-canvas-bg"></canvas>
+
+    <!-- Theme Switcher Floating Widget -->
+    <div class="theme-switcher-widget" id="theme-widget">
+        <button class="theme-trigger" aria-label="Change Color Theme" id="theme-trigger-btn">
+            <i class="fa-solid fa-palette"></i>
+        </button>
+        <div class="theme-options">
+            <button class="theme-dot-btn theme-light-blue active" data-theme="light-blue"
+                title="Royal Blue & White (Light)" aria-label="Light Blue Theme"></button>
+            <button class="theme-dot-btn theme-sapphire-dark" data-theme="sapphire-dark" title="Sapphire Night (Dark)"
+                aria-label="Dark Sapphire Theme"></button>
+            <button class="theme-dot-btn theme-cobalt" data-theme="cobalt" title="Cobalt Space"
+                aria-label="Cobalt Theme"></button>
+            <button class="theme-dot-btn theme-emerald" data-theme="emerald" title="Emerald Cyan"
+                aria-label="Emerald Theme"></button>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo" id="nav-logo">
+                <span class="logo-accent">&lt;</span>Shifa Shaikh<span class="logo-accent"> /&gt;</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link" id="nav-link-home"><i
+                                class="fa-solid fa-house nav-icon"></i> Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link" id="nav-link-about"><i
+                                class="fa-solid fa-user nav-icon"></i> About Me</a></li>
+                    <li class="nav-item"><a href="skills.html" class="nav-link" id="nav-link-skills"><i
+                                class="fa-solid fa-code nav-icon"></i> Skills</a></li>
+                    <li class="nav-item"><a href="projects.html" class="nav-link active" id="nav-link-projects"><i
+                                class="fa-solid fa-laptop-code nav-icon"></i> Projects</a></li>
+                    <li class="nav-item"><a href="education.html" class="nav-link" id="nav-link-education"><i
+                                class="fa-solid fa-graduation-cap nav-icon"></i> Education</a></li>
+                    <li class="nav-item"><a href="resume.html" class="nav-link" id="nav-link-resume"><i
+                                class="fa-solid fa-file-lines nav-icon"></i> Resume</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link" id="nav-link-contact"><i
+                                class="fa-solid fa-envelope nav-icon"></i> Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-sm btn-primary nav-cta-btn" id="nav-cta">
+                    <i class="fa-solid fa-paper-plane"></i> Let's Connect
+                </a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Wrapper -->
+    <main>
+
+        <!-- Featured Projects Section -->
+        <section id="projects" class="projects-section inner-page-section reveal-on-scroll">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge"><i class="fa-solid fa-laptop-code"></i> Portfolio Work</span>
+                    <h2 class="section-title">Featured <span class="gradient-blue-text">Projects</span></h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <!-- Projects Filter Buttons -->
+                <div class="projects-filter-bar">
+                    <button class="project-filter-btn active" data-filter="all">All Projects</button>
+                    <button class="project-filter-btn" data-filter="python">Python & Web</button>
+                    <button class="project-filter-btn" data-filter="data">Data & AI</button>
+                </div>
+
+                <div class="projects-grid" id="projects-grid">
+
+                    <!-- Featured Project 1: Cafe Menu Management System -->
+                    <div class="project-card reveal-on-scroll reveal-delay-1" data-category="python">
+                        <div class="project-banner">
+                            <img src="assets/project1.png" alt="Cafe Menu Management System" class="project-img">
+                            <div class="project-banner-overlay">
+                                <button class="btn-modal-open" onclick="openProjectModal('cafe')">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> View Details
+                                </button>
+                            </div>
+                            <span class="featured-badge"><i class="fa-solid fa-star"></i> Featured Project</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">
+                                <span class="project-category">Python & SQL Application</span>
+                            </div>
+                            <h3 class="project-title">Cafe Menu Management System</h3>
+                            <p class="project-summary">
+                                A comprehensive menu management and checkout solution built with Python & Streamlit.
+                                Features menu item creation, category filtering, cart calculations, order tax
+                                management, and receipt summary generation.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tech-tag">Python 3</span>
+                                <span class="tech-tag">Streamlit</span>
+                                <span class="tech-tag">SQL Database</span>
+                                <span class="tech-tag">OOP</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="btn btn-sm btn-primary" onclick="openProjectModal('cafe')">
+                                    <i class="fa-solid fa-circle-info"></i> Project Details
+                                </button>
+                                <a href="https://github.com/shifashaikh" target="_blank" rel="noopener noreferrer"
+                                    class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> GitHub Repo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Featured Project 2: Sales Data Analytics Dashboard -->
+                    <div class="project-card reveal-on-scroll reveal-delay-2" data-category="data">
+                        <div class="project-banner">
+                            <img src="assets/project3.png" alt="Sales Data Analytics Dashboard" class="project-img">
+                            <div class="project-banner-overlay">
+                                <button class="btn-modal-open" onclick="openProjectModal('sales')">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> View Details
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">
+                                <span class="project-category">Data Science & Analytics</span>
+                            </div>
+                            <h3 class="project-title">Sales Data Analytics Dashboard</h3>
+                            <p class="project-summary">
+                                End-to-end analytical pipeline that ingests retail transactions, performs automated data
+                                cleaning with Pandas, runs SQL grouping queries, and plots visual revenue insights.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Pandas</span>
+                                <span class="tech-tag">Matplotlib</span>
+                                <span class="tech-tag">SQL</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="btn btn-sm btn-primary" onclick="openProjectModal('sales')">
+                                    <i class="fa-solid fa-circle-info"></i> Project Details
+                                </button>
+                                <a href="https://github.com/shifashaikh" target="_blank" rel="noopener noreferrer"
+                                    class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> GitHub Repo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Featured Project 3: AI Concepts & Problem Solving System -->
+                    <div class="project-card reveal-on-scroll reveal-delay-3" data-category="data">
+                        <div class="project-banner">
+                            <img src="assets/project2.png" alt="AI Concepts & Problem Solving System"
+                                class="project-img">
+                            <div class="project-banner-overlay">
+                                <button class="btn-modal-open" onclick="openProjectModal('ai')">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> View Details
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">
+                                <span class="project-category">Artificial Intelligence</span>
+                            </div>
+                            <h3 class="project-title">AI Concepts & Logic Engine</h3>
+                            <p class="project-summary">
+                                An exploratory AI model demonstrating search algorithms, rule-based inference engines,
+                                and structural problem-solving methods for intelligent decision automation.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">AI Logic</span>
+                                <span class="tech-tag">Intelligent Algorithms</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="btn btn-sm btn-primary" onclick="openProjectModal('ai')">
+                                    <i class="fa-solid fa-circle-info"></i> Project Details
+                                </button>
+                                <a href="https://github.com/shifashaikh" target="_blank" rel="noopener noreferrer"
+                                    class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> GitHub Repo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">
+                    <span class="logo-accent">&lt;</span>Shifa Shaikh<span class="logo-accent"> /&gt;</span>
+                </a>
+                <p class="footer-tagline">BCA Graduate • Data Science & AI Aspirant • Python & SQL Developer</p>
+                <p class="footer-location"><i class="fa-solid fa-location-dot"></i> Chittorgarh, Rajasthan, India</p>
+            </div>
+
+            <div class="footer-nav">
+                <a href="index.html" class="footer-link">Home</a>
+                <a href="about.html" class="footer-link">About Me</a>
+                <a href="skills.html" class="footer-link">Skills</a>
+                <a href="projects.html" class="footer-link">Projects</a>
+                <a href="education.html" class="footer-link">Education</a>
+                <a href="resume.html" class="footer-link">Resume</a>
+                <a href="contact.html" class="footer-link">Contact</a>
+            </div>
+
+            <div class="footer-copyright">
+                <p>&copy; 2026 Shifa Shaikh. All rights reserved. Professional Blue & White Portfolio.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Project Modal -->
+    <div class="modal-backdrop" id="project-modal">
+        <div class="modal-card">
+            <button class="modal-close" onclick="closeProjectModal()">&times;</button>
+            <div class="modal-body" id="modal-content-area">
+                <!-- Dynamically injected via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Main JavaScript Logic -->
+    <script src="script.js"></script>
+</body>
+
+</html>

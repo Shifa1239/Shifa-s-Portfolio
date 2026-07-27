@@ -291,6 +291,12 @@ h1, h2, h3, h4, h5, h6 {
     padding: 100px 0;
 }
 
+.inner-page-section {
+    padding-top: calc(var(--nav-height) + 40px);
+    padding-bottom: 80px;
+    min-height: calc(100vh - 200px);
+}
+
 /* --------------------------------------------------------------------------
    3. Theme Switcher Widget
    -------------------------------------------------------------------------- */

@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light-blue">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Skills | Shifa Shaikh - Data Science & AI Portfolio</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Explore technical skills of Shifa Shaikh - Python programming, SQL databases, Data Science analytics, HTML5/CSS3/JS, and AI concepts.">
+    <meta name="keywords"
+        content="Shifa Shaikh, Skills, Python, SQL, DBMS, Data Science, Artificial Intelligence, HTML, CSS, JavaScript, Git">
+    <meta name="author" content="Shifa Shaikh">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+
+    <!-- Custom Animated Pointer -->
+    <div class="custom-cursor-dot" id="cursor-dot"></div>
+    <div class="custom-cursor-outline" id="cursor-outline"></div>
+
+    <!-- Background Animated Tech Mesh canvas -->
+    <canvas id="tech-canvas-bg"></canvas>
+
+    <!-- Theme Switcher Floating Widget -->
+    <div class="theme-switcher-widget" id="theme-widget">
+        <button class="theme-trigger" aria-label="Change Color Theme" id="theme-trigger-btn">
+            <i class="fa-solid fa-palette"></i>
+        </button>
+        <div class="theme-options">
+            <button class="theme-dot-btn theme-light-blue active" data-theme="light-blue"
+                title="Royal Blue & White (Light)" aria-label="Light Blue Theme"></button>
+            <button class="theme-dot-btn theme-sapphire-dark" data-theme="sapphire-dark" title="Sapphire Night (Dark)"
+                aria-label="Dark Sapphire Theme"></button>
+            <button class="theme-dot-btn theme-cobalt" data-theme="cobalt" title="Cobalt Space"
+                aria-label="Cobalt Theme"></button>
+            <button class="theme-dot-btn theme-emerald" data-theme="emerald" title="Emerald Cyan"
+                aria-label="Emerald Theme"></button>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo" id="nav-logo">
+                <span class="logo-accent">&lt;</span>Shifa Shaikh<span class="logo-accent"> /&gt;</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link" id="nav-link-home"><i
+                                class="fa-solid fa-house nav-icon"></i> Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link" id="nav-link-about"><i
+                                class="fa-solid fa-user nav-icon"></i> About Me</a></li>
+                    <li class="nav-item"><a href="skills.html" class="nav-link active" id="nav-link-skills"><i
+                                class="fa-solid fa-code nav-icon"></i> Skills</a></li>
+                    <li class="nav-item"><a href="projects.html" class="nav-link" id="nav-link-projects"><i
+                                class="fa-solid fa-laptop-code nav-icon"></i> Projects</a></li>
+                    <li class="nav-item"><a href="education.html" class="nav-link" id="nav-link-education"><i
+                                class="fa-solid fa-graduation-cap nav-icon"></i> Education</a></li>
+                    <li class="nav-item"><a href="resume.html" class="nav-link" id="nav-link-resume"><i
+                                class="fa-solid fa-file-lines nav-icon"></i> Resume</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link" id="nav-link-contact"><i
+                                class="fa-solid fa-envelope nav-icon"></i> Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-sm btn-primary nav-cta-btn" id="nav-cta">
+                    <i class="fa-solid fa-paper-plane"></i> Let's Connect
+                </a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Wrapper -->
+    <main>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="skills-section inner-page-section reveal-on-scroll">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge"><i class="fa-solid fa-code"></i> Technical Stack</span>
+                    <h2 class="section-title">My Skills & <span class="gradient-blue-text">Proficiencies</span></h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <!-- Skill Filter Tabs -->
+                <div class="skills-tab-bar">
+                    <button class="skill-tab-btn active" data-category="all">All Skills</button>
+                    <button class="skill-tab-btn" data-category="languages">Languages & Web</button>
+                    <button class="skill-tab-btn" data-category="data">Data & AI</button>
+                    <button class="skill-tab-btn" data-category="tools">Tools & Platforms</button>
+                </div>
+
+                <div class="skills-grid" id="skills-container">
+
+                    <!-- Python -->
+                    <div class="skill-card reveal-on-scroll reveal-delay-1" data-category="languages">
+                        <div class="skill-head">
+                            <div class="skill-icon-bg python-bg">
+                                <i class="fa-brands fa-python"></i>
+                            </div>
+                            <div class="skill-title-meta">
+                                <h3 class="skill-title">Python</h3>
+                                <span class="skill-level-badge">Advanced</span>
+                            </div>
+                        </div>
+                        <p class="skill-desc">OOP principles, data structures, automation scripts, and Streamlit
+                            application development.</p>
+                        <div class="skill-progress-wrapper">
+                            <div class="progress-info"><span>Proficiency</span><span>90%</span></div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-chips">
+                            <span class="chip">Python 3</span>
+                            <span class="chip">OOP</span>
+                            <span class="chip">Scripting</span>
+                            <span class="chip">Streamlit</span>
+                        </div>
+                    </div>
+
+                    <!-- SQL Database -->
+                    <div class="skill-card reveal-on-scroll reveal-delay-2" data-category="data">
+                        <div class="skill-head">
+                            <div class="skill-icon-bg sql-bg">
+                                <i class="fa-solid fa-database"></i>
+                            </div>
+                            <div class="skill-title-meta">
+                                <h3 class="skill-title">SQL & Relational DB</h3>
+                                <span class="skill-level-badge">Advanced</span>
+                            </div>
+                        </div>
+                        <p class="skill-desc">Relational schema design, complex JOINs, aggregation queries, and MySQL
+                            database management.</p>
+                        <div class="skill-progress-wrapper">
+                            <div class="progress-info"><span>Proficiency</span><span>85%</span></div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-chips">
+                            <span class="chip">SQL Queries</span>
+                            <span class="chip">MySQL</span>
+                            <span class="chip">DBMS</span>
+                            <span class="chip">Data Modeling</span>
+                        </div>
+                    </div>
+
+                    <!-- HTML & CSS -->
+                    <div class="skill-card reveal-on-scroll reveal-delay-3" data-category="languages">
+                        <div class="skill-head">
+                            <div class="skill-icon-bg html-bg">
+                                <i class="fa-brands fa-html5"></i>
+                            </div>
+                            <div class="skill-title-meta">
+                                <h3 class="skill-title">HTML5 & CSS3</h3>
+                                <span class="skill-level-badge">Intermediate</span>
+                            </div>
+                        </div>
+                        <p class="skill-desc">Semantic HTML markup, CSS Flexbox & Grid, responsive layouts, and modern
+                            UI animations.</p>
+                        <div class="skill-progress-wrapper">
+                            <div class="progress-info"><span>Proficiency</span><span>85%</span></div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-chips">
+                            <span class="chip">Semantic HTML</span>
+                            <span class="chip">Flexbox / Grid</span>
+                            <span class="chip">Responsive Design</span>
+                        </div>
+                    </div>
+
+                    <!-- JavaScript -->
+                    <div class="skill-card reveal-on-scroll reveal-delay-1" data-category="languages">
+                        <div class="skill-head">
+                            <div class="skill-icon-bg js-bg">
+                                <i class="fa-brands fa-js"></i>
+                            </div>
+                            <div class="skill-title-meta">
+                                <h3 class="skill-title">JavaScript (ES6+)</h3>
+                                <span class="skill-level-badge">Intermediate</span>
+                            </div>
+                        </div>
+                        <p class="skill-desc">DOM manipulation, event listeners, async promises, interactive widgets,
+                            and ES6 syntax.</p>
+                        <div class="skill-progress-wrapper">
+                            <div class="progress-info"><span>Proficiency</span><span>75%</span></div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 75%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-chips">
+                            <span class="chip">ES6+</span>
+                            <span class="chip">DOM API</span>
+                            <span class="chip">Async/Await</span>
+                        </div>
+                    </div>
+
+                    <!-- Data Science -->
+                    <div class="skill-card reveal-on-scroll reveal-delay-2" data-category="data">
+                        <div class="skill-head">
+                            <div class="skill-icon-bg ds-bg">
+                                <i class="fa-solid fa-chart-line"></i>
+                            </div>
+                            <div class="skill-title-meta">
+                                <h3 class="skill-title">Data Science Foundations</h3>
+                                <span class="skill-level-badge">Core Learner</span>
+                            </div>
+                        </div>
+                        <p class="skill-desc">Data preprocessing, exploratory analysis (EDA), Pandas dataframes, and
+                            Matplotlib data visualization.</p>
+                        <div class="skill-progress-wrapper">
+                            <div class="progress-info"><span>Proficiency</span><span>80%</span></div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-chips">
+                            <span class="chip">Pandas</span>
+                            <span class="chip">NumPy</span>
+                            <span class="chip">Data Cleaning</span>
+                            <span class="chip">Matplotlib</span>
+                        </div>
+                    </div>
+
+                    <!-- AI Concepts -->
+                    <div class="skill-card reveal-on-scroll reveal-delay-3" data-category="data">
+                        <div class="skill-head">
+                            <div class="skill-icon-bg ai-bg">
+                                <i class="fa-solid fa-brain"></i>
+                            </div>
+                            <div class="skill-title-meta">
+                                <h3 class="skill-title">AI & Intelligent Systems</h3>
+                                <span class="skill-level-badge">Certified</span>
+                            </div>
+                        </div>
+                        <p class="skill-desc">Artificial Intelligence principles, problem solving, knowledge
+                            representation, and intelligent algorithms.</p>
+                        <div class="skill-progress-wrapper">
+                            <div class="progress-info"><span>Proficiency</span><span>75%</span></div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 75%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-chips">
+                            <span class="chip">AI Theory</span>
+                            <span class="chip">Problem Solving</span>
+                            <span class="chip">Logic Trees</span>
+                        </div>
+                    </div>
+
+                    <!-- Git & GitHub -->
+                    <div class="skill-card reveal-on-scroll reveal-delay-1" data-category="tools">
+                        <div class="skill-head">
+                            <div class="skill-icon-bg git-bg">
+                                <i class="fa-brands fa-git-alt"></i>
+                            </div>
+                            <div class="skill-title-meta">
+                                <h3 class="skill-title">Git & Version Control</h3>
+                                <span class="skill-level-badge">Intermediate</span>
+                            </div>
+                        </div>
+                        <p class="skill-desc">Git repositories, commits, branch management, GitHub code publishing, and
+                            version history.</p>
+                        <div class="skill-progress-wrapper">
+                            <div class="progress-info"><span>Proficiency</span><span>80%</span></div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-chips">
+                            <span class="chip">Git CLI</span>
+                            <span class="chip">GitHub</span>
+                            <span class="chip">Version History</span>
+                        </div>
+                    </div>
+
+                    <!-- IDEs & Platforms -->
+                    <div class="skill-card reveal-on-scroll reveal-delay-2" data-category="tools">
+                        <div class="skill-head">
+                            <div class="skill-icon-bg ide-bg">
+                                <i class="fa-solid fa-laptop-code"></i>
+                            </div>
+                            <div class="skill-title-meta">
+                                <h3 class="skill-title">IDEs & Workspaces</h3>
+                                <span class="skill-level-badge">Advanced</span>
+                            </div>
+                        </div>
+                        <p class="skill-desc">Development setups in IntelliJ IDEA, VS Code, Replit, and interactive
+                            notebooks.</p>
+                        <div class="skill-progress-wrapper">
+                            <div class="progress-info"><span>Proficiency</span><span>85%</span></div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-chips">
+                            <span class="chip">IntelliJ IDEA</span>
+                            <span class="chip">VS Code</span>
+                            <span class="chip">Replit</span>
+                            <span class="chip">Jupyter</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">
+                    <span class="logo-accent">&lt;</span>Shifa Shaikh<span class="logo-accent"> /&gt;</span>
+                </a>
+                <p class="footer-tagline">BCA Graduate • Data Science & AI Aspirant • Python & SQL Developer</p>
+                <p class="footer-location"><i class="fa-solid fa-location-dot"></i> Chittorgarh, Rajasthan, India</p>
+            </div>
+
+            <div class="footer-nav">
+                <a href="index.html" class="footer-link">Home</a>
+                <a href="about.html" class="footer-link">About Me</a>
+                <a href="skills.html" class="footer-link">Skills</a>
+                <a href="projects.html" class="footer-link">Projects</a>
+                <a href="education.html" class="footer-link">Education</a>
+                <a href="resume.html" class="footer-link">Resume</a>
+                <a href="contact.html" class="footer-link">Contact</a>
+            </div>
+
+            <div class="footer-copyright">
+                <p>&copy; 2026 Shifa Shaikh. All rights reserved. Professional Blue & White Portfolio.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Main JavaScript Logic -->
+    <script src="script.js"></script>
+</body>
+
+</html>

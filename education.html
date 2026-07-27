@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light-blue">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education & Qualifications | Shifa Shaikh - Data Science & AI Portfolio</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Academic path and credentials of Shifa Shaikh - BCA Graduate from Mohanlal Sukhadia University, AI Certified Specialist, and Commerce Graduate.">
+    <meta name="keywords"
+        content="Shifa Shaikh, Education, BCA, MLSU, Mohanlal Sukhadia University, AI Certification, Chittorgarh, Grade A+">
+    <meta name="author" content="Shifa Shaikh">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+
+    <!-- Custom Animated Pointer -->
+    <div class="custom-cursor-dot" id="cursor-dot"></div>
+    <div class="custom-cursor-outline" id="cursor-outline"></div>
+
+    <!-- Background Animated Tech Mesh canvas -->
+    <canvas id="tech-canvas-bg"></canvas>
+
+    <!-- Theme Switcher Floating Widget -->
+    <div class="theme-switcher-widget" id="theme-widget">
+        <button class="theme-trigger" aria-label="Change Color Theme" id="theme-trigger-btn">
+            <i class="fa-solid fa-palette"></i>
+        </button>
+        <div class="theme-options">
+            <button class="theme-dot-btn theme-light-blue active" data-theme="light-blue"
+                title="Royal Blue & White (Light)" aria-label="Light Blue Theme"></button>
+            <button class="theme-dot-btn theme-sapphire-dark" data-theme="sapphire-dark" title="Sapphire Night (Dark)"
+                aria-label="Dark Sapphire Theme"></button>
+            <button class="theme-dot-btn theme-cobalt" data-theme="cobalt" title="Cobalt Space"
+                aria-label="Cobalt Theme"></button>
+            <button class="theme-dot-btn theme-emerald" data-theme="emerald" title="Emerald Cyan"
+                aria-label="Emerald Theme"></button>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo" id="nav-logo">
+                <span class="logo-accent">&lt;</span>Shifa Shaikh<span class="logo-accent"> /&gt;</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link" id="nav-link-home"><i
+                                class="fa-solid fa-house nav-icon"></i> Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link" id="nav-link-about"><i
+                                class="fa-solid fa-user nav-icon"></i> About Me</a></li>
+                    <li class="nav-item"><a href="skills.html" class="nav-link" id="nav-link-skills"><i
+                                class="fa-solid fa-code nav-icon"></i> Skills</a></li>
+                    <li class="nav-item"><a href="projects.html" class="nav-link" id="nav-link-projects"><i
+                                class="fa-solid fa-laptop-code nav-icon"></i> Projects</a></li>
+                    <li class="nav-item"><a href="education.html" class="nav-link active" id="nav-link-education"><i
+                                class="fa-solid fa-graduation-cap nav-icon"></i> Education</a></li>
+                    <li class="nav-item"><a href="resume.html" class="nav-link" id="nav-link-resume"><i
+                                class="fa-solid fa-file-lines nav-icon"></i> Resume</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link" id="nav-link-contact"><i
+                                class="fa-solid fa-envelope nav-icon"></i> Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-sm btn-primary nav-cta-btn" id="nav-cta">
+                    <i class="fa-solid fa-paper-plane"></i> Let's Connect
+                </a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Wrapper -->
+    <main>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section inner-page-section reveal-on-scroll">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge"><i class="fa-solid fa-graduation-cap"></i> Academic Path</span>
+                    <h2 class="section-title">Education & <span class="gradient-blue-text">Credentials</span></h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="timeline-wrapper">
+
+                    <!-- Timeline item 1: BCA -->
+                    <div class="timeline-card reveal-on-scroll reveal-delay-1">
+                        <div class="timeline-marker">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <span class="timeline-date"><i class="fa-solid fa-calendar-days"></i> 2023 - 2026
+                                        (Graduating)</span>
+                                    <h3 class="timeline-degree">Bachelor of Computer Applications (BCA)</h3>
+                                    <h4 class="timeline-institution">Mohanlal Sukhadia University (MLSU) | Chittorgarh,
+                                        Rajasthan</h4>
+                                </div>
+                                <span class="grade-pill"><i class="fa-solid fa-award"></i> Grade A+ Standing</span>
+                            </div>
+                            <p class="timeline-description">
+                                Pursuing comprehensive degree in computer applications with focused coursework in
+                                Programming in Python, Database Management Systems (DBMS), Data Structures & Algorithms
+                                (DSA), Software Engineering, and Web Development.
+                            </p>
+                            <div class="coursework-chips">
+                                <span class="cw-chip">Python Scripting</span>
+                                <span class="cw-chip">Database Management (SQL)</span>
+                                <span class="cw-chip">Data Structures</span>
+                                <span class="cw-chip">Web Technologies (HTML/CSS/JS)</span>
+                                <span class="cw-chip">System Analysis</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline item 2: AI Certification -->
+                    <div class="timeline-card reveal-on-scroll reveal-delay-2">
+                        <div class="timeline-marker">
+                            <i class="fa-solid fa-certificate"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <span class="timeline-date"><i class="fa-solid fa-award"></i> Certified
+                                        Credential</span>
+                                    <h3 class="timeline-degree">AI Fluency & Intelligent Systems Certification</h3>
+                                    <h4 class="timeline-institution">Advanced AI Systems Training</h4>
+                                </div>
+                                <span class="grade-pill cert-pill"><i class="fa-solid fa-circle-check"></i>
+                                    Certified</span>
+                            </div>
+                            <p class="timeline-description">
+                                Specialized credential focusing on artificial intelligence theory, problem-solving
+                                techniques, data inference, and applying AI frameworks to solve real-world industry
+                                tasks.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline item 3: Senior Secondary -->
+                    <div class="timeline-card reveal-on-scroll reveal-delay-3">
+                        <div class="timeline-marker">
+                            <i class="fa-solid fa-school"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <span class="timeline-date"><i class="fa-solid fa-calendar-days"></i>
+                                        Completed</span>
+                                    <h3 class="timeline-degree">Senior Secondary (12th Grade - Commerce Stream)</h3>
+                                    <h4 class="timeline-institution">Chittorgarh, Rajasthan</h4>
+                                </div>
+                            </div>
+                            <p class="timeline-description">
+                                Completed higher secondary education with a strong focus in Accountancy, Business Studies,
+                                Economics, and Computer Fundamentals.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">
+                    <span class="logo-accent">&lt;</span>Shifa Shaikh<span class="logo-accent"> /&gt;</span>
+                </a>
+                <p class="footer-tagline">BCA Graduate • Data Science & AI Aspirant • Python & SQL Developer</p>
+                <p class="footer-location"><i class="fa-solid fa-location-dot"></i> Chittorgarh, Rajasthan, India</p>
+            </div>
+
+            <div class="footer-nav">
+                <a href="index.html" class="footer-link">Home</a>
+                <a href="about.html" class="footer-link">About Me</a>
+                <a href="skills.html" class="footer-link">Skills</a>
+                <a href="projects.html" class="footer-link">Projects</a>
+                <a href="education.html" class="footer-link">Education</a>
+                <a href="resume.html" class="footer-link">Resume</a>
+                <a href="contact.html" class="footer-link">Contact</a>
+            </div>
+
+            <div class="footer-copyright">
+                <p>&copy; 2026 Shifa Shaikh. All rights reserved. Professional Blue & White Portfolio.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Main JavaScript Logic -->
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -5,21 +5,36 @@
 document.addEventListener('DOMContentLoaded', () => {
 
     // ==========================================================================
-    // 1. Scroll Progress & Navbar Scrolled Class
+    // 1. Scroll Progress & Active Page / Navbar Scrolled Class
     // ==========================================================================
     const scrollProgress = document.getElementById('scroll-progress');
     const navbar = document.getElementById('navbar');
     const navLinks = document.querySelectorAll('.nav-link');
     const sections = document.querySelectorAll('section[id]');
 
+    // Highlight active link based on current page URL
+    const currentPath = window.location.pathname;
+    let pageName = currentPath.split('/').pop();
+    if (!pageName || pageName === '') pageName = 'index.html';
+
+    navLinks.forEach(link => {
+        const href = link.getAttribute('href');
+        if (href === pageName || (pageName === 'index.html' && (href === 'index.html' || href === '#hero'))) {
+            navLinks.forEach(l => l.classList.remove('active'));
+            link.classList.add('active');
+        }
+    });
+
     window.addEventListener('scroll', () => {
         const scrollY = window.scrollY;
 
         // Sticky Navbar shadow
-        if (scrollY > 40) {
-            navbar.classList.add('scrolled');
-        } else {
-            navbar.classList.remove('scrolled');
+        if (navbar) {
+            if (scrollY > 40) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
         }
 
         // Scroll Progress Bar
@@ -29,21 +44,23 @@ document.addEventListener('DOMContentLoaded', () => {
             scrollProgress.style.width = `${progress}%`;
         }
 
-        // Active Section Link Highlight
-        sections.forEach(section => {
-            const sectionHeight = section.offsetHeight;
-            const sectionTop = section.offsetTop - 100;
-            const sectionId = section.getAttribute('id');
+        // Active Section Link Highlight (if multi-sections present on same page)
+        if (sections.length > 1) {
+            sections.forEach(section => {
+                const sectionHeight = section.offsetHeight;
+                const sectionTop = section.offsetTop - 100;
+                const sectionId = section.getAttribute('id');
 
-            if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-                navLinks.forEach(link => {
-                    link.classList.remove('active');
-                    if (link.getAttribute('href') === `#${sectionId}`) {
-                        link.classList.add('active');
-                    }
-                });
-            }
-        });
+                if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+                    navLinks.forEach(link => {
+                        if (link.getAttribute('href') === `#${sectionId}`) {
+                            navLinks.forEach(l => l.classList.remove('active'));
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        }
     });
 
     // ==========================================================================
